@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Login - Techy Park</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+
+    <!-- Shared Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Techy Park</div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div class="nav-cart" onclick="window.location.href='index.html#cart'">
+                🛒 Cart: <span id="cart-count">0</span>
+            </div>
+            <a href="login.html" class="btn-login">Sign In</a>
+        </div>
+    </nav>
+
+    <div class="auth-wrapper">
+        <div class="auth-container">
+            <h1 class="auth-title">Account Login</h1>
+            
+            <form class="auth-form" onsubmit="event.preventDefault(); alert('Login demo successful!');">
+                <div class="form-group">
+                    <label>Phone / E-Mail</label>
+                    <input type="text" placeholder="Phone / E-Mail" required>
+                </div>
+                
+                <div class="form-group">
+                    <div class="label-row">
+                        <label>Password</label>
+                        <a href="#" class="forgot-link">Forgotten Password?</a>
+                    </div>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                
+                <button type="submit" class="btn-primary-auth">Login</button>
+                
+                <div class="divider">
+                    <span>Don't have an account?</span>
+                </div>
+                
+                <a href="register.html" class="btn-secondary-auth">Create Your Account</a>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
